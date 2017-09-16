@@ -33,3 +33,8 @@ Memories can refresh the mind and bring back the energy you used to have.
 Other hobbies which can relax your mind could be drawing, knitting, crocheting, artwork, cooking, and so on.
 
 Rearranging furniture and maintaining a clean house also helps a lot. Burning incense/agarbatti sticks really helps to clear the negative energy present in the house.
+
+
+### Disclaimer
+
+This post was copied from Steemit. Original post was made by @sayee [here](https://steemit.com/peace/@sayee/5-ways-to-be-peaceful-and-feel-relaxed).
